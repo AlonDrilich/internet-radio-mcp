@@ -1,6 +1,8 @@
 # internet-radio-mcp
 
 [![AlonDrilich/internet-radio-mcp MCP server](https://glama.ai/mcp/servers/AlonDrilich/internet-radio-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AlonDrilich/internet-radio-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alondrilich-internet-radio-mcp-dd275f59/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alondrilich-internet-radio-mcp-dd275f59)
+
 
 An open-source [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for internet radio. It lets Claude, Cursor, VS Code Copilot and other MCP clients search radio stations worldwide and get their direct stream URLs. It also lists top and trending stations, countries and genres.
 
